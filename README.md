@@ -11,6 +11,10 @@ cannot check the app: open **System Settings → Privacy & Security** and choose
 
 Windows and Linux versions are coming.
 
+## User guide
+
+[USBCEE Power Tester User Guide (PDF)](https://github.com/usbcee/power-tester-releases/releases/latest/download/USBCEE-Power-Tester-User-Guide.pdf): installing, connecting a board, testing adapters, settings, updates and troubleshooting.
+
 ## Updates
 
 The app checks for new versions by itself. In **Settings → App updates** you can have them installed automatically,
